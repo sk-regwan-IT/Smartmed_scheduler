@@ -1,0 +1,8 @@
+user_id,role,name,email,password_hash,specialty,location,availability
+p1,patient,P,p@e.com,x,,,available
+d1,doctor,DocA,d@e.com,x,Cardiology,NY,available
+d2,doctor,DocB,d2@e.com,x,Dermatology,SF,available
+pat-001,patient,John Doe,john.doe@example.com,$2b$12$dxY3wRyDzBqYFfSXTfNUB.9caWeh9DJ2Nkyqnyik4x.Jt61773rkK,,,available
+pat-002,patient,Jane Miller,jane.miller@example.com,$2b$12$i.gkMPmInlM44vRHhO4oMuyaVUMsxbXfHuI054pX54yQS89xoWoo.,,,available
+c4d5f5ff-b5de-4a22-ac1b-e291672694b0,patient,shaik,regwan@gmail.com,$2b$12$dsot2cY97Yf3HzQo5mo4xeVKiKXTrbBHYCserxnfaflBOdZ.hyfUW,,,available
+e9ea37ef-4502-4af7-89da-87dfe491b773,doctor,shaik,shaik@gmail.com,$2b$12$O5rIWSFAwl6f1EybhJ5Y8e5tNypWKffRkOqzowpGdo62fQbQpfQRu,neuro surgoen,pa,available

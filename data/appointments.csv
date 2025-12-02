@@ -1,0 +1,6 @@
+appointment_id,patient_id,doctor_id,date,time,status,created_at,notes
+a1,p1,d1,2025-10-31,09:00,Confirmed,t,
+a2,p1,d2,2025-11-01,10:00,Confirmed,t,
+7b29c744-19e8-4959-8306-db7b7228744e,c4d5f5ff-b5de-4a22-ac1b-e291672694b0,d1,2025-12-02,09:00,Cancelled,2025-12-02T16:46:06.007794,checking
+effd262d-1aad-4550-a6cb-d1abbba82dce,c4d5f5ff-b5de-4a22-ac1b-e291672694b0,e9ea37ef-4502-4af7-89da-87dfe491b773,2025-12-04,09:00,Cancelled,2025-12-02T16:59:18.732668,headache
+6db2ce8c-f39e-46bc-9612-37629a8fa8de,c4d5f5ff-b5de-4a22-ac1b-e291672694b0,e9ea37ef-4502-4af7-89da-87dfe491b773,2025-12-02,12:30,Confirmed,2025-12-02T17:00:18.300572,recheck
